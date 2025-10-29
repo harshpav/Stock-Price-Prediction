@@ -1,7 +1,7 @@
 streamlit
-pandas
 numpy
-yfinance
-tensorflow
-scikit-learn
+pandas
 matplotlib
+yfinance
+scikit-learn
+tensorflow
